@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Your Brand - App Marketing Solutions</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      color: #1a1a1a;
+      background-color: #ffffff;
+    }
+    header {
+      background-color: #102340; /* MobileAction dark blue tone */
+      padding: 20px;
+      color: white;
+      text-align: center;
+    }
+    nav a {
+      margin: 0 15px;
+      color: white;
+      text-decoration: none;
+    }
+    .hero {
+      padding: 60px 20px;
+      background-color: #f7f9fc;
+      text-align: center;
+    }
+    .hero h1 {
+      font-size: 2.5em;
+      color: #102340;
+    }
+    .section {
+      padding: 40px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    .section h2 {
+      color: #102340;
+    }
+    footer {
+      background-color: #102340;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>YourCompany</h1>
+    <nav>
+      <a href="#solutions">Solutions</a>
+      <a href="#why">Why Us</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <h1>Boost Your App Growth with Intelligence & Automation</h1>
+    <p>All-in-one solutions for App Store Optimization and Apple Search Ads</p>
+  </div>
+
+  <div class="section" id="solutions">
+    <h2>Our Solutions</h2>
+    <ul>
+      <li>🧠 ASO Intelligence: Keyword tracking and competitor research</li>
+      <li>🎯 Apple Search Ads Automation: Save time & maximize ROAS</li>
+      <li>📊 Market Intelligence: Insights across categories and countries</li>
+      <li>📱 Ad Intelligence: Analyze mobile creatives & placements</li>
+    </ul>
+  </div>
+
+  <div class="section" id="why">
+    <h2>Why Choose Us?</h2>
+    <p>Trusted by thousands of developers and marketers around the world, our platform gives you the tools and support to grow smarter.</p>
+  </div>
+
+  <div class="section" id="contact">
+    <h2>Get in Touch</h2>
+    <p>Email: support@yourcompany.com</p>
+    <p>Phone: +1 234-567-8900</p>
+  </div>
+
+  <footer>
+    &copy; 2025 YourCompany. All rights reserved.
+  </footer>
+
+</body>
+</html>
